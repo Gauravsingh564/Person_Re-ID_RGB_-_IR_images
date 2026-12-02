@@ -1,0 +1,9 @@
+# model weights and checkpoints (too large for git; see README)
+*.pth
+*.pt
+*.npy
+*.tmp
+__pycache__/
+*.pyc
+log*.txt
+.ipynb_checkpoints/

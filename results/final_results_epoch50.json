@@ -1,0 +1,60 @@
+{
+  "model": "PRISM v2, final epoch 50 (30 planned + 20 continued)",
+  "protocol": "SYSU-MM01, IR query -> RGB gallery, single-shot, mean of 10 random gallery trials",
+  "results": {
+    "plain": {
+      "all": {
+        "R1": 67.55,
+        "R5": 90.97,
+        "R10": 96.0,
+        "R20": 98.64,
+        "mAP": 64.76,
+        "mINP": 50.98
+      },
+      "indoor": {
+        "R1": 74.31,
+        "R5": 93.99,
+        "R10": 97.63,
+        "R20": 99.26,
+        "mAP": 78.94,
+        "mINP": 75.41
+      }
+    },
+    "flip": {
+      "all": {
+        "R1": 68.08,
+        "R5": 91.33,
+        "R10": 96.19,
+        "R20": 98.76,
+        "mAP": 65.35,
+        "mINP": 51.74
+      },
+      "indoor": {
+        "R1": 74.57,
+        "R5": 94.23,
+        "R10": 97.74,
+        "R20": 99.29,
+        "mAP": 79.3,
+        "mINP": 75.85
+      }
+    },
+    "flip_rerank": {
+      "all": {
+        "R1": 82.71,
+        "R5": 96.13,
+        "R10": 97.98,
+        "R20": 99.26,
+        "mAP": 80.14,
+        "mINP": 70.3
+      },
+      "indoor": {
+        "R1": 87.34,
+        "R5": 96.35,
+        "R10": 98.32,
+        "R20": 99.37,
+        "mAP": 89.39,
+        "mINP": 87.48
+      }
+    }
+  }
+}
